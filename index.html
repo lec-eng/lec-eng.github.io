@@ -25,6 +25,17 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/styles-SplashLEC.css">
+  <style>
+    /* Homepage feature service cards: image + focal point per card (this page only).
+       Images: Splash-Background = remote pump station site, -1 = switchboard build.
+       Positions follow card order (1-6). */
+    .services-grid--feature > .service-card:nth-child(1) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 74% 22%; } /* raised platform + control cubicle */
+    .services-grid--feature > .service-card:nth-child(2) .svc-bg { background-image: url('images/hero/Splash-Background1.jpg'); background-position: 40% 26%; } /* busbars + copper links */
+    .services-grid--feature > .service-card:nth-child(3) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 62% 58%; } /* steel stairs + frame */
+    .services-grid--feature > .service-card:nth-child(4) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 34% 32%; } /* riser pipe + headworks */
+    .services-grid--feature > .service-card:nth-child(5) .svc-bg { background-image: url('images/hero/Splash-Background1.jpg'); background-position: 42% 44%; } /* control gear + terminals */
+    .services-grid--feature > .service-card:nth-child(6) .svc-bg { background-image: url('images/hero/Splash-Background1.jpg'); background-position: 26% 64%; } /* red air circuit breakers */
+  </style>
   <link rel="icon" type="image/x-icon" href="images/favicon/favicon.ico">
   <link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96">
   <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg">
@@ -159,42 +170,66 @@
           <h2>Capabilities &amp; Services</h2>
           <p>Electrical engineering, switchboards and controls, delivered in-house.</p>
         </div>
-        <div class="services-grid fade-in">
+        <div class="services-grid services-grid--feature fade-in">
           <a class="service-card fade-in" href="engineering.html">
-            <div class="service-icon"><i class="fas fa-compass-drafting"></i></div>
-            <h3>Engineering &amp; Design</h3>
-            <p>Concept to detailed design, Arc Flash assessments and earthing studies.</p>
-            <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+            <div class="svc-bg" aria-hidden="true"></div>
+            <div class="svc-feature-body">
+              <h3>Engineering &amp; Design</h3>
+              <div class="svc-feature-reveal"><div>
+                <p>Concept to detailed design, Arc Flash assessments and earthing studies.</p>
+                <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+              </div></div>
+            </div>
           </a>
           <a class="service-card fade-in" href="switchboards.html">
-            <div class="service-icon"><i class="fas fa-object-group"></i></div>
-            <h3>Switchboard Design &amp; Manufacture</h3>
-            <p>AS/NZS 61439 Design Verified switchboards, MCCs and control cubicles.</p>
-            <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+            <div class="svc-bg" aria-hidden="true"></div>
+            <div class="svc-feature-body">
+              <h3>Switchboard Design &amp; Manufacture</h3>
+              <div class="svc-feature-reveal"><div>
+                <p>AS/NZS 61439 Design Verified switchboards, MCCs and control cubicles.</p>
+                <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+              </div></div>
+            </div>
           </a>
           <a class="service-card fade-in" href="services.html">
-            <div class="service-icon"><i class="fas fa-plug-circle-bolt"></i></div>
-            <h3>Electrical Installation</h3>
-            <p>HV and LV installation, cabling, terminations and equipment upgrades.</p>
-            <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+            <div class="svc-bg" aria-hidden="true"></div>
+            <div class="svc-feature-body">
+              <h3>Electrical Installation</h3>
+              <div class="svc-feature-reveal"><div>
+                <p>HV and LV installation, cabling, terminations and equipment upgrades.</p>
+                <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+              </div></div>
+            </div>
           </a>
           <a class="service-card fade-in" href="services.html">
-            <div class="service-icon"><i class="fas fa-gauge-high"></i></div>
-            <h3>Process Instrumentation</h3>
-            <p>Supply, installation, calibration and commissioning of field instruments.</p>
-            <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+            <div class="svc-bg" aria-hidden="true"></div>
+            <div class="svc-feature-body">
+              <h3>Process Instrumentation</h3>
+              <div class="svc-feature-reveal"><div>
+                <p>Supply, installation, calibration and commissioning of field instruments.</p>
+                <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+              </div></div>
+            </div>
           </a>
           <a class="service-card fade-in" href="controls.html">
-            <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
-            <h3>Control, SCADA &amp; Automation</h3>
-            <p>Integrated control solutions, backed by Factory Acceptance Testing.</p>
-            <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+            <div class="svc-bg" aria-hidden="true"></div>
+            <div class="svc-feature-body">
+              <h3>Control, SCADA &amp; Automation</h3>
+              <div class="svc-feature-reveal"><div>
+                <p>Integrated control solutions, backed by Factory Acceptance Testing.</p>
+                <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+              </div></div>
+            </div>
           </a>
           <a class="service-card fade-in" href="controls.html">
-            <div class="service-icon"><i class="fas fa-network-wired"></i></div>
-            <h3>Communications &amp; Integration</h3>
-            <p>Ethernet, PROFINET, Modbus, radio and fibre, from field to SCADA.</p>
-            <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+            <div class="svc-bg" aria-hidden="true"></div>
+            <div class="svc-feature-body">
+              <h3>Communications &amp; Integration</h3>
+              <div class="svc-feature-reveal"><div>
+                <p>Ethernet, PROFINET, Modbus, radio and fibre, from field to SCADA.</p>
+                <span class="service-more">Learn more <i class="fas fa-arrow-right"></i></span>
+              </div></div>
+            </div>
           </a>
         </div>
       </div>

@@ -24,6 +24,17 @@
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
   <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Expanding service cards: image + focal point per card (this page only).
+       Images: Splash-Background = remote pump station site, -1 = switchboard build.
+       Positions follow card order (1-6). */
+    .services-grid--expand > .service-card:nth-child(1) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 8% 50%; } /* chain-mesh fence + gate */
+    .services-grid--expand > .service-card:nth-child(2) .svc-bg { background-image: url('images/hero/Splash-Background1.jpg'); background-position: 28% 62%; } /* red air circuit breakers */
+    .services-grid--expand > .service-card:nth-child(3) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 45% 88%; } /* site track + shadows */
+    .services-grid--expand > .service-card:nth-child(4) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 24% 56%; } /* headworks handrail */
+    .services-grid--expand > .service-card:nth-child(5) .svc-bg { background-image: url('images/hero/Splash-Background1.jpg'); background-position: 45% 42%; } /* relays + terminals */
+    .services-grid--expand > .service-card:nth-child(6) .svc-bg { background-image: url('images/hero/Splash-Background.jpg'); background-position: 74% 20%; } /* platform control cubicle */
+  </style>
   <link rel="icon" type="image/x-icon" href="images/favicon/favicon.ico">
   <link rel="icon" type="image/png" href="images/favicon/favicon-96x96.png" sizes="96x96">
   <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg">
@@ -96,44 +107,53 @@
     <!-- ===== SERVICES ===== -->
     <section id="services" class="section">
       <div class="container">
-        <div class="services-grid fade-in">
-          <div class="service-card fade-in">
-            <div class="service-icon"><i class="fas fa-compass-drafting"></i></div>
-            <h3>Engineering &amp; Design</h3>
-            <p>From engineering studies and conceptual design through to detailed design and technical specifications, LEC delivers specialist engineering and design services across the resources, power and water sectors. Our in-house team covers the full project lifecycle, including equipment selection, technical specifications, Arc Flash Hazard Assessments and Protection Design, Earthing Design and Studies, and Soil Resistivity Testing supporting safe, compliant and high-performing electrical infrastructure.</p>
+        <div class="services-grid services-grid--expand fade-in">
+          <div class="service-card fade-in" tabindex="0">
+            <div class="svc-panel">
+              <div class="svc-bg" aria-hidden="true"></div>
+              <h3>Engineering &amp; Design</h3>
+              <p>From engineering studies and conceptual design through to detailed design and technical specifications, LEC delivers specialist engineering and design services across the resources, power and water sectors. Our in-house team covers the full project lifecycle, including equipment selection, technical specifications, Arc Flash Hazard Assessments and Protection Design, Earthing Design and Studies, and Soil Resistivity Testing supporting safe, compliant and high-performing electrical infrastructure.</p>
+            </div>
           </div>
-          <div class="service-card fade-in">
-            <div class="service-icon"><i class="fas fa-object-group"></i></div>
-            <h3>Switchboard Design &amp; Manufacture</h3>
-            <p>LEC are specialist in design, manufacture, installation and commissioning of electrical switchboards. All assemblies are delivered as AS/NZS 61439 Design Verified switchboards, ensuring compliance, performance and reliability across all projects. Products include Modular Switchboard Systems, Switchrooms, MCCs, Distribution Boards, Marshalling Panels, Solar Arrays, Remote IO, and Control &amp; SCADA Cubicles.</p>
+          <div class="service-card fade-in" tabindex="0">
+            <div class="svc-panel">
+              <div class="svc-bg" aria-hidden="true"></div>
+              <h3>Switchboard Design &amp; Manufacture</h3>
+              <p>LEC are specialist in design, manufacture, installation and commissioning of electrical switchboards. All assemblies are delivered as AS/NZS 61439 Design Verified switchboards, ensuring compliance, performance and reliability across all projects. Products include Modular Switchboard Systems, Switchrooms, MCCs, Distribution Boards, Marshalling Panels, Solar Arrays, Remote IO, and Control &amp; SCADA Cubicles.</p>
+            </div>
           </div>
-          <div class="service-card fade-in">
-            <div class="service-icon"><i class="fas fa-plug-circle-bolt"></i></div>
-            <h3>Electrical Installation</h3>
-            <p>LEC has multi-skilled field teams delivering installation of electrical infrastructure across high and low voltage systems. Expertise includes switchgear, motor control centres, starters, motors and control equipment. Underground cabling systems &mdash; power, control, data and telemetry. Modifications and upgrading of electrical equipment. Cable terminations including high voltage.</p>
+          <div class="service-card fade-in" tabindex="0">
+            <div class="svc-panel">
+              <div class="svc-bg" aria-hidden="true"></div>
+              <h3>Electrical Installation</h3>
+              <p>LEC has multi-skilled field teams delivering installation of electrical infrastructure across high and low voltage systems. Expertise includes switchgear, motor control centres, starters, motors and control equipment. Underground cabling systems &mdash; power, control, data and telemetry. Modifications and upgrading of electrical equipment. Cable terminations including high voltage.</p>
+            </div>
           </div>
-          <div class="service-card fade-in">
-            <div class="service-icon"><i class="fas fa-gauge-high"></i></div>
-            <h3>Process Instrumentation</h3>
-            <p>LEC supplies, installs, calibrates and commissions process measurement instrumentation across water infrastructure and industrial projects including control valves, level sensors, flow meters and all field instrument requirements. All instruments are calibrated and verified before handover and integrated with the control and SCADA systems.</p>
+          <div class="service-card fade-in" tabindex="0">
+            <div class="svc-panel">
+              <div class="svc-bg" aria-hidden="true"></div>
+              <h3>Process Instrumentation</h3>
+              <p>LEC supplies, installs, calibrates and commissions process measurement instrumentation across water infrastructure and industrial projects including control valves, level sensors, flow meters and all field instrument requirements. All instruments are calibrated and verified before handover and integrated with the control and SCADA systems.</p>
+            </div>
           </div>
-          <div class="service-card fade-in">
-            <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
-            <h3>Control, SCADA &amp; Automation</h3>
-            <p>From concept through to commissioning, LEC delivers integrated control solutions for water infrastructure and industrial projects. We analyse process requirements, integrate the right hardware and software, and design secure, resilient communication networks, all backed by detailed specifications and rigorous Factory Acceptance Testing. This reduces risk and speeds up commissioning.</p>
+          <div class="service-card fade-in" tabindex="0">
+            <div class="svc-panel">
+              <div class="svc-bg" aria-hidden="true"></div>
+              <h3>Control, SCADA &amp; Automation</h3>
+              <p>From concept through to commissioning, LEC delivers integrated control solutions for water infrastructure and industrial projects. We analyse process requirements, integrate the right hardware and software, and design secure, resilient communication networks, all backed by detailed specifications and rigorous Factory Acceptance Testing. This reduces risk and speeds up commissioning.</p>
+            </div>
           </div>
-          <div class="service-card fade-in">
-            <div class="service-icon"><i class="fas fa-network-wired"></i></div>
-            <h3>Communications &amp; Integration</h3>
-            <p>LEC designs and delivers complete communications and integration solutions from field instruments through to enterprise-level platforms. Our team covers communications design, site surveys and desktop studies, plus the programming and configuration of Ethernet, PROFINET, PROFIBUS, Modbus, Fieldbus, radio and fibre networks. This gives reliable data flow and interoperability from field sensor through to SCADA.</p>
+          <div class="service-card fade-in" tabindex="0">
+            <div class="svc-panel">
+              <div class="svc-bg" aria-hidden="true"></div>
+              <h3>Communications &amp; Integration</h3>
+              <p>LEC designs and delivers complete communications and integration solutions from field instruments through to enterprise-level platforms. Our team covers communications design, site surveys and desktop studies, plus the programming and configuration of Ethernet, PROFINET, PROFIBUS, Modbus, Fieldbus, radio and fibre networks. This gives reliable data flow and interoperability from field sensor through to SCADA.</p>
+            </div>
           </div>
         </div>
-        
-        <br>
         <div class="container">
           <div class="service-panels fade-in">
             <h3>Water Corporation of WA Preferred Supplier Panels</h3>
-            <br>
             <div class="service-panels-list">
               <span class="service-panel-tag"><a href="#services">Arc Flash Design Panel</a></span>
               <span class="service-panel-tag"><a href="#services">Low Voltage Switchboards Panel</a></span>
